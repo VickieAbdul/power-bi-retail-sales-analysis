@@ -76,47 +76,42 @@ This structure ensures:
 
 The dashboard focuses on core retail KPIs, including:
 
-Total Sales
+- Total Sales
 
-Total Profit
+- Total Profit
 
-Returned Orders Analysis
+- Returned Orders Analysis
 
-Sales & Profit Trends over Time
+- Sales & Profit Trends over Time
 
-Category and Sub-Category Profit Performance
+- Category and Sub-Category Profit Performance
 
-Sales distribution by product segments
+- Sales distribution by product segments
 
-geographic profit Performance
+- Geographic profit Performance
 
-Insights & Business Value
+### Insights & Business Value
 
 This analysis helps stakeholders:
 
-Identify profitable and unprofitable product categories, subcategories and segments
+- Identify profitable and unprofitable product categories, subcategories and segments
 
-Understand how discounts affect margins
+- Monitor sales trends across the time period
 
-Monitor sales trends across regions and time periods
+- Assess the business impact of returned orders
 
-Assess the business impact of returned orders
+### Tools & Skills Demonstrated
 
-The dashboard is designed to support data-driven decision-making, not just reporting.
+- Power BI
 
-Tools & Skills Demonstrated
+- Power Query (data cleaning & transformation)
 
-Power BI
+- Data modeling & relationships
 
-Power Query (data cleaning & transformation)
+- DAX measures for KPIs
 
-Data modeling & relationships
+- Business-focused dashboard design
 
-DAX measures for KPIs
+  
 
-Business-focused dashboard design
-
-Author
-
-Victoria Abdulkadir
-Data Analyst | SQL • Python • Power BI
+Dataset From:https://www.kaggle.com/datasets/bitricks/superstore-dataset
